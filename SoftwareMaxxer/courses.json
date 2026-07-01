@@ -1,0 +1,38 @@
+{
+    "CSSE1001": {
+        "title": "Introduction to Software Engineering",
+        "description": "Introduces programming fundamentals using Python.",
+        "units": 2,
+        "prerequisites": "None",
+        "url": "https://course-profiles.uq.edu.au/course-profiles/CSSE1001-21300-7520#course-overview",
+        "semester": "",
+        "assessment": "Not provided"
+    },
+    "MATH1051": {
+        "title": "Calculus and Linear Algebra I",
+        "description": "Calculus and linear algebra for science and engineering students.",
+        "units": 2,
+        "prerequisites": "High school specialist mathematics (QCAA)",
+        "url": "https://course-profiles.uq.edu.au/course-profiles/MATH1051-22195-7520#course-overview",
+        "semester": "",
+        "assessment": "Not provided"
+    },
+    "INFS1200": {
+        "title": "Introduction to Information Systems",
+        "description": "Covers databases, SQL, ER modelling, normalization and information systems.",
+        "units": 2,
+        "prerequisites": "None",
+        "url": "https://course-profiles.uq.edu.au/course-profiles/INFS1200-61130-7460#course-overview",
+        "semester": "",
+        "assessment": "Not provided"
+    },
+    "MATH1081": {
+        "title": "Advanced Discrete Mathematics",
+        "description": "This course covers the topics from MATH1061 in greater depth and breadth. Propositional & predicate logic, valid arguments, methods of proof. Elementary set theory. Elementary graph theory. Relations & functions. Induction & recursive definitions. Counting methods (pigeonhole, inclusion/exclusion). Introductory probability. Binary operations, groups, fields. Applications of finite fields. Elementary number theory.",
+        "units": 2,
+        "prerequisites": "None",
+        "url": "https://course-profiles.uq.edu.au/course-profiles/MATH1081-22263-7620#course-overview",
+        "semester": "Semester 1",
+        "assessment": "Grading: 10% applied class participation, 30% across 3 assignments (Mar\u2013May 2026), 20% in-semester hurdle exam (held a weekend between late March\u2013early May), and 40% end-of-semester hurdle exam (6\u201320 June 2026)."
+    }
+}

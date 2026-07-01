@@ -1,0 +1,38 @@
+{
+    "CSSE1001": [
+        {
+            "discord_id": "hidden",
+            "username": "example_user",
+            "display_name": "example_user_display",
+            "rating": 4,
+            "feedback": "Its a good introductory course, dont go to the practical classes they are useless, applied are good if you decide to skip lectures since they pretty much summarise the lectures themselves (whichever of the two is the 2 hour one, dont go to that one...). Use W3Schools and avoid using chatGPT to not struggle on your midterm."
+        }
+    ],
+    "MATH1051": [
+        {
+            "discord_id": "hidden",
+            "username": "example_user",
+            "display_name": "example_user_display",
+            "rating": 4,
+            "feedback": "Good math course"
+        }
+    ],
+    "INFS1200": [
+        {
+            "discord_id": "hidden",
+            "username": "example_user",
+            "display_name": "example_user_display",
+            "rating": 4,
+            "feedback": "Good introductory databases course with a good lecturer. The course is well-structured and covers the fundamentals of databases, SQL, ER modelling, normalization, and information systems. The lecturer is approachable and provides clear explanations. Overall, a solid course for anyone interested in information systems."
+        }
+    ],
+    "MATH1081": [
+        {
+            "discord_id": "hidden",
+            "username": "example_user",
+            "display_name": "example_user_display",
+            "rating": 5,
+            "feedback": "Great professor and course, very challenging but rewarding. The professor is very approachable and helpful, and the course content is well-structured and comprehensive. Highly recommend for anyone interested in discrete mathematics."
+        }
+    ]
+}
